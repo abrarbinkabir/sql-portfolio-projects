@@ -1,0 +1,10 @@
+# DuckDB database and exported tables
+output/
+
+# notebook checkpoints
+.ipynb_checkpoints/
+
+# system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
