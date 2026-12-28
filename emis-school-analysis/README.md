@@ -1,6 +1,6 @@
 # Bangladesh Secondary Schools: SQL Analysis with DuckDB
 
-This project analyses public data on more than 32,000 secondary schools, colleges and madrasahs in Bangladesh with SQL in DuckDB. It builds one clean list of institutions, checks the 2023 and 2024 SSC results for errors, and compares results across regions, school types, staffing, facilities and years.
+This project uses SQL in DuckDB to analyse public data on more than 32,000 secondary schools, colleges and madrasahs in Bangladesh. The EMIS portal splits these institutions across several overlapping lists, so the code merges them into one list with a single row for each institution. It then checks the 2023 and 2024 SSC results for errors and missing entries before comparing pass and A+ rates by region, school type, staffing, facilities and year.
 
 ## Structure
 
@@ -23,7 +23,7 @@ pip install duckdb jupysql jupyter
 
 ## Data
 
-The project uses public reports from the Education Management Information System (EMIS) of the Directorate of Secondary and Higher Education, Bangladesh (https://emis.gov.bd), downloaded with guest access in December 2026. The reports were converted to CSV, and phone numbers, email and web addresses were removed. The files are in `input/`:
+The project uses public reports from the Education Management Information System (EMIS) of the Directorate of Secondary and Higher Education, Bangladesh (https://emis.gov.bd). The reports were converted to CSV, and phone numbers, email and web addresses were removed. The files are in `input/`:
 
 - `institutes_mpo.csv`  MPO-listed institutes
 - `institutes_non_mpo.csv`  non-MPO institutes
